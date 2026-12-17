@@ -58,6 +58,11 @@ export default function ConcertApp({
       g.events.push(e);
       m.set(e.venueKey, g);
     }
+    const mins = (t?: string) => {
+      const m = t && /(\d+)(?::(\d+))?\s*([AP])M/.exec(t);
+      return m ? ((+m[1] % 12) + (m[3] === "P" ? 12 : 0)) * 60 + +(m[2] ?? 0) : 9999;
+    };
+    for (const g of m.values()) g.events.sort((a, b) => a.date.localeCompare(b.date) || mins(a.time) - mins(b.time));
     return [...m.values()].sort((a, b) => a.venue.name.localeCompare(b.venue.name));
   }, [events, venues]);
 

@@ -17,11 +17,20 @@ EVENTS_OFFLINE=1 npm run dev   # skip the live fetch and use the seed snapshot
 
 ## Deploy
 
-Import the repo on Vercel; no env vars needed.
+Import the repo on Vercel. No env vars are required. Optionally set `TICKETMASTER_API_KEY` (free at developer.ticketmaster.com) to add times for Ticketmaster venues.
 
-## Adding a source (e.g. show times)
+## Show times (enrichers)
 
-Implement `EventSource` (`src/lib/types.ts`) and add it to `SOURCES` in `src/lib/sources/index.ts`. Events merge by `date|venueKey|title`. Racket has no show times; the `time` field is rendered when a source provides it. Candidate adapters: WordPress Events Calendar REST (`/wp-json/tribe/events/v1/events`: White Squirrel, Dakota, Metronome), first-avenue.com calendar (First Ave, Entry, Turf, Fine Line), Ticketmaster Discovery (Varsity, Target Center, Pantages).
+Racket has dates and links but no start times. Enrichers in `src/lib/enrich/` look up times for Racket rows. They match on (venue, date), first by identical URL and then by title overlap. They never add or remove rows. If an enricher fails or times out (15s), the Racket row is shown unchanged, and the failure is listed in `/api/events` → `errors`.
+
+| Enricher | Venues | Time | Link |
+|---|---|---|---|
+| First Avenue (follows Racket's first-avenue.com/event link) | First Ave, 7th St Entry, Turf Club, Fine Line | "Show Starts", else "Doors" | AXS "Buy Tickets" |
+| The Events Calendar REST (`/wp-json/tribe/events/v1/events`) | White Squirrel, Dakota, Metronome | `start_date` | venue page, only when Racket's link is weak |
+| Google Calendar public ICS | Eagles 34 | DTSTART (weekly/daily RRULE supported) | none |
+| Ticketmaster Discovery (needs `TICKETMASTER_API_KEY`) | any venue in the table (Varsity, Target Center, Pantages…) | `localTime` | Ticketmaster URL |
+
+Earlier enrichers in `ENRICHERS` take priority. `/api/events` → `enriched` shows how many rows each one filled. To add a venue to an existing enricher, add it to `SITES` / `CALENDARS`. To add a new event feed, implement `EventSource` and add it to `SOURCES` in `src/lib/sources/index.ts`.
 
 ## Caveats
 
