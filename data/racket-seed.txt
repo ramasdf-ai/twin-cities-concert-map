@@ -1,0 +1,278 @@
+# Snapshot of https://racketmn.com/ho-ho-etc-its-your-complete-concert-calendar-dec-15-21
+# Used only as an offline fallback when the live fetch fails. Format: "## Weekday, Month Day" then "Artists @ Venue | url".
+@post https://racketmn.com/ho-ho-etc-its-your-complete-concert-calendar-dec-15-21
+@published 2026-12-15
+## Tuesday, December 15
+DJ Cam Jones @ Acadia | https://www.acadiacafe.com/events
+Greatest Jam on Earth @ Blues Saloon | https://www.bluessaloon.org/Schedule.html
+Mistress Ginger’s Generation X-mas @ Bryant Lake Bowl | https://www.bryantlakebowl.com/theater/generation-x-mas2026
+International Reggae Allstars @ Bunker’s | https://bunkersmusic.com/calendar/
+Dan Chouinard @ Crooners | https://www.croonersmn.com/events/the-annual-holiday-sing-along-with-dan-chouinard/
+The Holiday Songbook @ Crooners | https://www.croonersmn.com/events/the-holiday-songbook-3/
+Erin Livingston and Ted Godbout @ Crooners | https://www.croonersmn.com/events/erin-livingston-and-ted-godbout/
+Sarah Morris + the Sometimes Elves @ Dakota | https://www.dakotacooks.com/event/sarah-morris-the-sometimes-elves-dec15-2026/
+St. Dominic’s Trio @ Driftwood Char Bar | https://driftwoodcharbar.com/
+Karaoke with On Call Entertainment @ Eagles 34 |
+Zacc Harris Trio @ Indeed Brewing | https://indeedbrewing.com/event/from-scratch-in-the-ox-zacc-harris-trio-2/
+Explosion Big Band @ Jazz Central | https://www.jazzcentralstudios.org/event-details/explosion-big-band-37
+River City Jazz Orchestra @ Minnesota Music Cafe | http://minnesotamusiccafe.com/home/calendar
+Sam Woodman @ Mortimer’s | https://www.mortimerscalendar.com/event-details-registration/popup-w-sam-woodman-2
+Southwest @ Orchestra Hall | https://www.minnesotaorchestra.org/tickets/calendar/rentals/southwest-orchestra-hall
+Old Timey Music Session @ Padraigs | https://www.padraigs.com/events/
+Cyril Neville, Omari Neville & the Fuel, Nicholas David @ Parkway Theater | https://theparkwaytheater.com/all-events/cyril-neville
+Live Music Artist Showcase @ Sociable Cider Werks |
+December Conspiracy Series feat. JoJo Green Sunshine and the Night Walkers @ 331 Club | https://331club.com/
+Worker’s Playtime with Becky Kapell @ 331 Club | https://331club.com/
+Charlie Brown Christmas feat. Blue Ox Trio @ Turf Club | https://first-avenue.com/event/2026-12-a-charlie-brown-christmas-tue/
+The New Havoline Supremes @ White Squirrel | https://whitesquirrelbar.com/event/the-new-havoline-supremes-5/
+Ormolu, Coach Patty, Salt Fangs @ White Squirrel | https://whitesquirrelbar.com/event/ormolu-w-coach-patty-salt-fangs/
+## Wednesday, December 16
+Borrowed Days Irish Band @ Acadia | https://www.acadiacafe.com/events
+MN Songwriter Showcase @ Aster Cafe |
+The Weasles, Cain & Co., Whisky Burn @ Amsterdam | https://events.amsterdambarandhall.com/event/the-weasles-cain-co-whisky-burn/amsterdam-bar-hall/saint-paul-minnesota/
+The Cherry Pit Open Jam @ Berlin | https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-dec-16-2026
+Hyde Quartet Holiday Show @ Berlin | https://www.berlinmpls.com/calendar/chresten-hyde-quartet-holiday-show
+Twine @ Bunker’s | https://bunkersmusic.com/calendar/
+1 Mic, 1 Cable, 30 Minutes @ Carbone’s | https://www.facebook.com/events/4572658849656049/
+Colleen Raye and Ted Godbout @ Crooners | https://www.croonersmn.com/events/colleen-raye-and-ted-godbout-2/
+Dan Chouinard @ Crooners | https://www.croonersmn.com/events/the-annual-holiday-sing-along-with-dan-chouinard-2/
+Cornbread Harris (Album Release) @ Crooners | https://www.croonersmn.com/events/cornbread-99-record-release/
+Jose James @ Dakota | https://www.dakotacooks.com/event/merry-christmas-from-jose-james-dec-2026/2026-12-16/
+Jackson Hoch, Steffi Brill, Sadie Maguire @ Driftwood Char Bar | https://driftwoodcharbar.com/
+The Twin Cities Ceili Band @ Dubliner Pub | https://thedublinerpub.com/show/the-twin-cities-ceili-band/?lre_date=2026-12-16
+Miss Shannon Presents Charmin Michelle @ Eagles 34 |
+Folk Punk and Friends @ Eagles 34 |
+Open Mic With Host Neal Dimick @ Ginkgo Coffee | https://ginkgocoffee.com/event/open-mic-with-host-neal-dimick/
+Tofte Lake Center Presents Echoes from the Lake @ Icehouse | https://icehouse.turntabletickets.com/shows/13535/2026-12-16
+Star of the North Concert Band @ Landmark Center | https://www.landmarkcenter.org/event/star-of-the-north-concert-band-holiday-concert-2/
+Pat Donohue & Friends @ Midway Saloon | https://www.themidwaysaloon.com/events/pat-donohue-and-friends
+Karaoke Christmas Blast with Chazz @ Minnesota Music Cafe | http://minnesotamusiccafe.com/home/calendar
+The Swamp Poppas @ Schooner Tavern | https://www.schoonertavern.com/live-music
+The Cameras (Album Release), Spaceport, True Green @ 7th St Entry | https://first-avenue.com/event/2026-12-the-cameras/
+NOLA RAVE @ Terminal Bar | https://terminalbarmn.com/live-music/
+Sweater Weather Songs with Jack Cassidy & Monica Livorsi @ 318 Cafe | https://www.three-eighteen.com/calendar
+Four Chord @ 331 Club | https://331club.com/
+Harold’s House Party on KFAI with Paul Barry Blues Band @ 331 Club | https://331club.com/
+A Charlie Brown Christmas feat. Blue Ox Trio @ Turf Club | https://first-avenue.com/event/2026-12-a-charlie-brown-christmas-wed/
+Boundaries @ Varsity Theater |
+Whiskey Wednesday @ White Squirrel | https://whitesquirrelbar.com/event/whiskey-wednesday/
+Lords of the Universe, Dog Gamn, Girdle of Judith @ White Squirrel | https://whitesquirrelbar.com/event/lords-of-the-universe-w-dog-gamn-girdle-of-judith/
+## Thursday, December 17
+Toys for Tots Takeover @ Abi’s | https://www.electroabis.com/tots
+Tony Paul and S.N.T. (Sold Not Told) @ Acadia | https://www.acadiacafe.com/events
+Dollar Store Cologne (Single Release) @ Amsterdam | https://events.amsterdambarandhall.com/event/dollar-store-cologne-single-release-show/amsterdam-bar-hall/saint-paul-minnesota/
+Jesse Irwin & Hibah Hassan @ Aster Cafe |
+Jaybee & the Routine @ Bunker’s | https://bunkersmusic.com/calendar/
+The Perpetual Iron Tour @ Cabooze | https://cabooze.com/
+Leslie Vincent @ Crooners | https://www.croonersmn.com/events/merry-times-at-maggies-with-leslie-vincent-3/
+Erica West @ Crooners | https://www.croonersmn.com/events/my-favorite-things-an-evening-of-holiday-favorites-with-erica-west/
+Jose James @ Dakota | https://www.dakotacooks.com/event/merry-christmas-from-jose-james-dec-2026/2026-12-16/
+Sodalites, PWS, the Del-Viles @ Day Block Brewing | https://www.dayblockbrewing.com/live-events/the-del-viles-pws-sodalites/
+Miners and Gardeners, Matt Angeles @ Driftwood Char Bar | https://driftwoodcharbar.com/
+Adam Kiesling @ Dubliner Pub | https://thedublinerpub.com/show/adam-kiesling/?lre_date=2026-12-17
+Devil Dodger @ Dubliner Pub | https://thedublinerpub.com/show/devil-dodger/?lre_date=2026-12-17
+LGBTQ+ Twin Cities Latin Dance @ Eagles 34 |
+Karaoke with On Call Entertainment @ Eagles 34 |
+Vinyl Night @ Gambit Brewing | https://gambitbrewingco.com/upcomingevents
+Common Ground @ Gidi Bar | https://www.gidimpls.com/vip
+Candlelight Christmas Classics @ Granada | https://feverup.com/m/673035
+Candlelight Vivaldi’s Four Seasons @ Granada | https://feverup.com/m/95744
+Snapz Live Band Open Mic @ Green Room | https://www.greenroommn.com/events#/events/200661
+Dirty P’s Thirsty 3rd Thursdays Club @ Hook and Ladder | https://thehookmpls.com/shows/dirty-p-s-thirsty-3rd-thursdays-club-december-17-2026-652587
+Cornbread & Friends @ Hook and Ladder | https://thehookmpls.com/shows/cornbread-friends-holiday-blues-show-december-17-2026-777777
+Maria and the Coins @ Icehouse | https://icehouse.turntabletickets.com/shows/13488/2026-12-17
+David Hazeltine feat. Billy Peterson @ Jazz Central | https://www.jazzcentralstudios.org/event-details/david-hazeltine-feat-billy-peterson-2
+Acoustic Thursdays @ Mainstreet Bar | https://mainstreetbar.com/hopkins-hopkins-mainstreet-bar-and-grill-events-music
+The Two Tenors @ Metronome Brewery | https://metronomebrewery.com/live-music/peter-kogan-jazz-presents-the-two-tenors/
+Matthew Rahaim and Peter Pisano, 1220TWO and Joe Horton @ Mia | https://tickets.artsmia.org/events/01a1aca9-eb9c-1d2b-3a48-433e35d97a47
+Sara Evans, Braden Hull @ Mystic Lake Casino | https://mysticlake.com/shows-and-events/sara-evans
+Handel’s Messiah @ Ordway | https://ordway.org/events/handels-messiah/
+Qawala, Enemy in the Sky, Pageant Dress @ Pilllar Forum | https://www.pilllar.com/collections/tickets/products/music-qawala-12-17-2026
+Mubbla Buggs, Billy Dankert Trio @ Schooner Tavern | https://www.schoonertavern.com/live-music
+Linus, Halfway Down, Cheap Bouquet, Portside Dive @ 7th St Entry | https://first-avenue.com/event/2026-12-linus-halfway-down-cheap-bouquet-and-portside-dive/
+Deb Harley & Friends @ 318 Cafe | https://www.three-eighteen.com/calendar
+Cross Pollination with Boudin Blanc and Hunny Bear @ 331 Club | https://331club.com/
+A Charlie Brown Christmas feat. Blue Ox Trio @ Turf Club | https://first-avenue.com/event/2026-12-a-charlie-brown-christmas-wed/
+Jazz Invitational @ Volstead’s | https://www.volsteads.com/live-events/paul-harper-6smp3-jyk6a-n4r7a-zwpgl-hrb9x-bcn2e
+Martin Devaney & Friends @ White Squirrel | https://whitesquirrelbar.com/event/martin-devaney-friends-w-tba-2/
+Ditty Wish Band Jingle Jam @ White Squirrel | https://whitesquirrelbar.com/event/ditty-wish/
+Popstar (Album Release) @ Zhora Darling | https://link.dice.fm/k2510ff22afc
+## Friday, December 18
+Big Wiz & T La Shawn @ Acadia | https://www.acadiacafe.com/events
+Latrice Royale @ Amsterdam | https://events.amsterdambarandhall.com/event/latrice-royale-why-it-gotta-be-white-christmas/amsterdam-bar-hall/saint-paul-minnesota/
+Funk Friday feat. TH3 @ Animales | https://animalesbbq.com/calendar/funk-friday-feat-th3-december-2026
+Aaron Tinjum & The Tangents @ Aster Cafe |
+Heyarlo Holidays @ Berlin | https://www.berlinmpls.com/calendar/heyarlo-holiday-christmas-concert-dec-18-2026
+Allen Hz @ Berlin | https://www.berlinmpls.com/calendar/late-night-lounge-allen-hz-dec-2026
+Jake Baldwin @ Berlin | https://www.berlinmpls.com/calendar/early-evening-jazz-jake-baldwin-holiday-show
+Drinkwine with Friends Band @ Blues Saloon | https://www.bluessaloon.org/Drinkwine_Band_2026-12-18.html
+Pop Rocks, DJ YS @ Boardwalk | https://www.boardwalkmn.com/events
+Alex Rossi @ Bunker’s | https://bunkersmusic.com/calendar
+Red Thread, Ponyfolk, Triple Fiddle @ Cedar Cultural Center | https://www.thecedar.org/events/red-thread-holiday
+Tommy Boynton and Friends @ Crooners | https://www.croonersmn.com/events/tommy-boynton-and-friends-2/
+Arne Fogel @ Crooners | https://www.croonersmn.com/events/arne-fogels-a-crosby-holiday-2/
+Southside Aces @ Dakota | https://www.dakotacooks.com/event/southside-aces-christmas-in-new-orleans-dec18-2026/2026-12-18/1/
+The Outcats, Burn the Ice @ Driftwood Char Bar | https://driftwoodcharbar.com/
+The Menagerie with DJ Lemony @ Dual Citizen | https://dcbc.com/event/the-menagerie-w-dj-lemony/
+Wild Colonial Bhoys @ Dubliner Pub | https://thedublinerpub.com/show/wild-colonial-bhoys/?lre_date=2026-12-18
+Karyn Lindell @ Eagles 34 |
+Answering Machine @ Eagles 34 |
+J-Mo and the J-Lighters @ Eagles 34 |
+House Party @ Fine Line | https://first-avenue.com/event/2026-12-house-party/
+Viva Knievel @ First Avenue | https://first-avenue.com/event/2026-12-viva-knievel/
+The Moby Dick Band @ Flying V | https://flyingvmusic.com/
+DJ Alffred @ Gidi Bar | https://www.gidimpls.com/vip
+New Money Old @ Ginkgo Coffee |
+Candlelight Christmas Classics @ Granada | https://feverup.com/m/673035
+Rolling Stoners @ Green Room | https://www.greenroommn.com/events#/events/202311
+Trio Carioca @ High Hat | https://thehighhatmn.com/events
+Yuletide Sweater Ball @ Hook and Ladder | https://thehookmpls.com/shows/yuletide-sweater-ball-december-18-2026-796167
+Hipshaker MPLS @ Hook and Ladder | https://thehookmpls.com/shows/hipshaker-mpls-heavy-funk-rare-soul-dance-party-december-18-2026-685475
+The Impromptu Project @ Icehouse | https://icehouse.turntabletickets.com/shows/14049/2026-12-18
+New Orleans Holiday: Rachel Holder with the Reid Kennedy Trio @ Jazz Central | https://www.jazzcentralstudios.org/event-details/new-orleans-holiday-rachel-holder-with-the-reid-kennedy-trio
+Thomasina Petrus & Kashimana Ahua @ Landmark Center | https://www.landmarkcenter.org/event/landmark-live-thomasina-petrus-kashimana-ahua/
+Vampa @ The Loft | https://skywaytheatre.com/event/vampa-2/
+Sugar Buzz @ Mainstreet Bar | https://mainstreetbar.com/
+Jeff Ray, Joe Savage, Gabriela Sweet, Dan Schwartz @ Metronome Brewery |
+Metal Night @ Minnesota Music Cafe | http://minnesotamusiccafe.com/home/calendar
+Gully Boys, Jooliette @ Mortimer’s | https://www.mortimerscalendar.com/event-details-registration/gully-boys-10-year-anniversary-tour-w-jooliette
+Handel’s Messiah @ Orchestra Hall | https://www.minnesotaorchestra.org/tickets/calendar/classical/handels-messiah
+Handel’s Messiah @ Ordway | https://ordway.org/events/handels-messiah/
+Gavin Strappe @ Padraigs | https://www.padraigs.com/events/
+The Honeydogs, Scott Allen & the List @ Parkway Theater | https://theparkwaytheater.com/
+Graham Jams Holiday with Milk, Yomchi, Public Meltdown @ Pilllar Forum | https://www.pilllar.com/collections/tickets/products/music-graham-jams-holiday-party-12-18-2026
+Maurice Jacox & We Still R @ Schooner Tavern | https://www.schoonertavern.com/live-music
+About to Run (Phish Tribute) @ 7th St Entry | https://first-avenue.com/event/2026-12-happy-boognish-holidays/
+Matt Mwangi Band @ Terminal Bar | https://terminalbarmn.com/live-music/
+The New Entangled Particles @ 318 Cafe | https://www.three-eighteen.com/calendar
+Le Cirque Rouge @ 331 Club | https://331club.com/
+Home Free @ Treasure Island | https://www.ticasino.com/events/home-free
+Trailer Trash @ Turf Club | https://first-avenue.com/event/2026-12-trailer-trash-fri/
+Glass Eyed Brother, Arcola, Sleepy Eye @ Underground Music | https://link.dice.fm/T85f1d86999b
+Jessica Vines @ Utepils Brewing | https://utepilsbrewing.com/events/
+R&B Only @ Varsity Theater | https://go.rnbonly.com/trk/rbolminneapolis121826venue
+Dakota Anderson Quartet @ Volstead’s | https://www.volsteads.com/live-events/kevin-gamble-3hfry-4pxsp
+Courtney Yasmineh (EP Release), Ira Haze @ White Squirrel | https://whitesquirrelbar.com/event/courtney-yasmineh/
+Peony Park, Bonder, Sugarcoat @ White Squirrel | https://whitesquirrelbar.com/event/sugarcoat/
+Kingpin's Crown, Gypsy Wizard Queen, Shadow Hex @ Zhora Darling | https://link.dice.fm/jc359bd5d1e8
+## Saturday, December 19
+DJ OG Carter @ Acadia | https://www.acadiacafe.com/events
+Heavy Metal Brass Band (Album Release) @ Amsterdam | https://events.amsterdambarandhall.com/event/heavy-metal-brass-band-deluxe-album-release/amsterdam-bar-hall/saint-paul-minnesota/
+Sweather Weather: Monica Livorsi & Jack Cassidy @ Aster Cafe |
+Ella Grace @ Berlin | https://www.berlinmpls.com/calendar/early-evening-jazz-ella-grace-dec-2026
+Heyarlo Holidays @ Berlin | https://www.berlinmpls.com/calendar/heyarlo-holiday-christmas-concert-dec-19-2026
+Kwey @ Berlin | https://www.berlinmpls.com/calendar/late-night-lounge-kwey-december-2026
+The Good, the Bad, the Funky @ Bunker’s | https://bunkersmusic.com/calendar
+Strictly R&B @ Cabooze | https://cabooze.com/
+The Beavers @ Carbone’s | https://www.facebook.com/events/1135080322274777/
+The Beatifics, Citrus Dummies, Tommy, Extraterrestrials, DJ Paddy Costello @ Cloudland | https://link.dice.fm/pd84026d7f6b
+Maud Hixson and Rick Carlson @ Crooners | https://www.croonersmn.com/events/silver-screen-songs-of-the-season-with-maud-hixson-and-rick-carlson/
+A Very Diva Christmas @ Crooners | https://www.croonersmn.com/events/divas-through-the-decades-a-very-diva-christmas/
+Kevin Gamble @ Crooners | https://www.croonersmn.com/events/kevin-gamble/
+Travis Anderson Trio @ Dakota | https://www.dakotacooks.com/event/travis-anderson-trios-a-charlie-brown-christmas-dec5-2026/2026-12-19/1/
+Farewell, Banana Grenade, Spinkick @ Dayblock Brewing | https://www.dayblockbrewing.com/live-events/farewell-banana-grenade-spinkick/
+The Great Northern, Joey Thursday @ Driftwood Char Bar | https://driftwoodcharbar.com/
+Lochtune @ Dubliner Pub | https://thedublinerpub.com/show/lochtune/?lre_date=2026-12-19
+The Jazz Outlaws Play A Charlie Brown Christmas @ Dusty’s | https://www.instagram.com/p/DgXcPeKkRGy/
+Silverteens @ Eagles 34 |
+Grunge Unplugged @ 56 Brewing | https://56brewing.com/event/live-music-grunge-mas-w-grunge-unplugged/
+Flannel, Pleezer, DJ Shane Kramer @ Fine Line | https://first-avenue.com/event/2026-12-ugly-sweater-song-party/
+The Big Wu, Salty Dog @ First Avenue | https://first-avenue.com/event/2026-12-the-big-wu/
+Hell of a Life, Atheena, Gauze, Million.Point.Million @ Flying V | https://flyingvmusic.com/
+Shelly Lynne @ Gambit Brewing | https://gambitbrewingco.com/upcomingevents/live-music-shelly-lynne
+DJ FAAJI x ENL x KEI @ Gidi Bar | https://www.gidimpls.com/vip
+Ellis Delaney @ Ginkgo Coffee | https://ginkgocoffee.com/event/ellis-delaney/
+Bayroom Presents KP: Naughty vs. Nice @ Green Room | https://www.greenroommn.com/events#/events/170395
+Wir Back @ High Hat | https://thehighhatmn.com/events
+The Belfast Cowboys @ Hook and Ladder | https://thehookmpls.com/shows/the-belfast-cowboys-santa-watch-at-the-hook-december-19-2026-742746
+Indigo Room: The HoliGAY Edition @ Hook and Ladder | https://thehookmpls.com/shows/indigo-room-the-holigay-edition-december-19-2026-800307
+Urgent Emergent Volume 12: You Betta Sing That @ Icehouse | https://icehouse.turntabletickets.com/shows/14173/2026-12-19
+New Orleans Holiday: Rachel Holder with the Reid Kennedy Trio @ Jazz Central | https://www.jazzcentralstudios.org/event-details/new-orleans-holiday-rachel-holder-with-the-reid-kennedy-trio
+Barely Alive @ The Loft | https://skywaytheatre.com/event/barely-alive-3/
+Skitzo Fonik @ Mainstreet Bar | https://mainstreetbar.com/
+Sam Stauning Quartet @ Metronome Brewery | https://metronomebrewery.com/live-music/sam-stauning-quartet/
+The Maxx Band @ Minnesota Music Cafe | http://minnesotamusiccafe.com/home/calendar
+The Assortment with DJ Michael Grey @ Mortimer’s | https://www.mortimerscalendar.com/event-details-registration/the-assortment-w-dj-michael-grey-12
+Hairball @ Mystic Lake Casino | https://mysticlake.com/shows-and-events/hairball
+Handel’s Messiah @ Orchestra Hall | https://www.minnesotaorchestra.org/tickets/calendar/classical/handels-messiah
+Handel’s Messiah @ Ordway | https://ordway.org/events/handels-messiah/
+Mill City Hot Club @ Padraigs | https://www.padraigs.com/events/
+Dan Rodriguez @ Parkway Theater | https://theparkwaytheater.com/all-events/rodriguez-xmas-26
+Heartstrings, Laura Hugo, Mary Bue & Friends @ Pattern Room |
+Real Dirty, Abalone, Aphid, Josiah Shipp @ Pilllar Forum | https://www.pilllar.com/collections/tickets/products/music-abalone-12-19-2026
+Jiggs Lee Invasion @ Schooner Tavern | https://www.schoonertavern.com/live-music
+Gully Boys, Pollyanna, 4th Curtis @ 7th St Entry | https://first-avenue.com/event/2026-12-gully-boys-early/
+Worm Grunter, Duck Bomb, Gruntr @ Terminal Bar | https://terminalbarmn.com/live-music/
+2 Girls & a Boyd @ 318 Cafe | https://www.three-eighteen.com/calendar
+Grim Lot @ 331 Club | https://331club.com/
+Trailer Trash @ Turf Club | https://first-avenue.com/event/2026-12-trailer-trash-sat/
+Emo Nite! with Loudernow @ Underground Music | https://link.dice.fm/N067ea55fc93
+FLUID FREQUENCIES - Dutchess x Bass Space Present WOBBLE MASTERED LVL 30 @ Uptown VFW | https://app.opendate.io/e/fluid-frequencies-dutchess-x-bass-space-present-wobble-mastered-lvl-30-december-19-2026-679863
+DJ Meredith Marks @ Varsity Theater |
+Katie Gearty @ Volstead’s | https://www.volsteads.com/live-events/kevin-gamble-3hfry-r4rgx
+Kamoinge Strings Holiday Concert @ Walker West | https://walkerwest.org/calendar/
+Small Circles MSP, Tiny Traces, Muun Bato @ White Squirrel | https://whitesquirrelbar.com/event/small-circles/
+Meghan Kreidler and Friends @ White Squirrel | https://whitesquirrelbar.com/event/meghan-kreidler-friends-3/
+Le Cirque Rouge @ White Squirrel | https://whitesquirrelbar.com/event/le-cirque-rouge-2/
+Death Makes Time, Beulah Rue, Threads Electric, Speedbilly @ Zhora Darling | https://link.dice.fm/m954a390593b
+## Sunday, December 20
+Shiner Shine Entertainment @ Acadia | https://www.acadiacafe.com/events
+Bottlerocket, Rock Melon, Dogface @ Amsterdam | https://events.amsterdambarandhall.com/event/bottlerocket-w-rock-melon-dogface/amsterdam-bar-hall/saint-paul-minnesota/
+Sunday Swing Brunch @ Aster Cafe | https://tables.toasttab.com/aster-cafe/experience/sunday-swing-brunch-8
+Mack OC Osinachi Christmas @ Berlin | https://www.berlinmpls.com/calendar/mac-oc-dj-faaji-christmas-2026
+Dr. Mambo’s Combo @ Bunker’s | https://bunkersmusic.com/calendar/
+Capri Big Band @ Capri Theater | https://thecapri.org/event/capri-big-band-holiday-show/
+Winter Solstice Sound Bath @ Cedar Cultural Center | https://www.thecedar.org/events/winter-solstice-sound-bath
+Divas Through the Decades @ Crooners | https://www.croonersmn.com/events/divas-through-the-decades-a-very-diva-christmas-2/
+Mia Dorr @ Crooners | https://www.croonersmn.com/events/mia-dorr-2/
+Hot Club Jazz Mania @ Crooners | https://www.croonersmn.com/events/jazz-manouche-for-the-holidays-with-hot-club-mania-quartet/
+T. Mychael Rambo and Thomasina Petrus @ Dakota | https://www.dakotacooks.com/series/t-mychael-rambo/hot-chocolate-for-the-holidays/2026-12-20/1/
+Andrew Walesch Big Band @ Dakota | https://www.dakotacooks.com/event/a-swingin-christmas-w-the-andrew-walesch-big-band-dec-2026/2026-12-21/
+Phine & Friends, Shotgun Ragtime Band @ Driftwood Char Bar | https://driftwoodcharbar.com/
+Birds of a Feather @ Dubliner Pub | https://thedublinerpub.com/show/birds-of-a-feather/?lre_date=2026-12-20
+Phil Heywood @ Dubliner Pub | https://thedublinerpub.com/show/phil-heywood/?lre_date=2026-12-20
+Sunday Trad Session @ Dubliner Pub | https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2026-12-20
+Twin Cities Country Dancers @ Eagles 34 |
+Karaoke with Reina Starr @ Eagles 34 |
+Irish Set Dance @ Eagles 34 |
+TC Ramblers @ Eagles 34 |
+Candlelight Christmas Classics @ Granada | https://feverup.com/m/673035
+Hark! A Very Beemer Christmas Pageant @ Icehouse | https://icehouse.turntabletickets.com/shows/13874/2026-12-20
+Lasse + KCMO/Pathways @ Jazz Central | https://www.jazzcentralstudios.org/event-details/lasse-kcmo-pathways
+Sarah Navratil @ Metronome Brewery | https://metronomebrewery.com/live-music/the-tristano-school-ft-sophia-kickhofel-sarah-navratil/
+Luzia Fuchsia, Girl Blunt, B2B, TECHNODOLL @ Mortimer’s | https://www.mortimerscalendar.com/event-details-registration/luzia-fuchsia-girl-blunt-b2b-technodoll
+Merry & Bright with Charles Lazarus @ Orchestra Hall | https://www.minnesotaorchestra.org/tickets/calendar/holiday/merry-and-bright-2
+Handel’s Messiah @ Ordway | https://ordway.org/events/handels-messiah/
+Sounds of Blackness @ Pantages Theatre | https://hennepinarts.org/events/sounds-of-blackness-the-night-before-christmas-concert-2026
+Anthony Shore’s Christmas With the King @ Parkway Theater | https://theparkwaytheater.com/all-events/elvis-christmas-2026
+Please Return, Aphid, Warcake @ Pilllar Forum | https://www.pilllar.com/collections/tickets/products/music-please-return-12-20-2026
+Church of Cornbread @ Schooner Tavern | https://www.schoonertavern.com/live-music
+Music Jam @ Schooner Tavern | https://www.schoonertavern.com/live-music
+For King + Country @ Target Center | https://www.targetcenter.com/events/detail/forkingandcountry2026
+Trailer Trash @ Turf Club | https://first-avenue.com/event/2026-12-trailer-trash-sat/
+A Charlie Brown Christmas feat. Blue Ox Trio @ Turf Club | https://first-avenue.com/event/2026-12-a-charlie-brown-christmas-sun/
+Scottie Miller @ 318 Cafe | https://www.three-eighteen.com/calendar
+Eleven Degenerates, Switchyard, Robert Wilkinson @ 331 Club | https://331club.com/
+East Lake Jazz-Mas @ White Squirrel | https://whitesquirrelbar.com/event/east-lake-jazz-mas/
+Karaoke With Ally @ White Squirrel | https://whitesquirrelbar.com/event/karaoke-with-ally-4/
+## Monday, December 21
+Cat Plants @ Acadia | https://www.acadiacafe.com/events
+Ella Grace MNtet @ Berlin | https://www.berlinmpls.com/calendar/ella-grace-mntet-dec-2026
+Bradley Beahan @ Crooners | https://www.croonersmn.com/events/brad-tidings-a-holiday-piano-bar-with-bradley-beahen/
+A Simple Christmas Wish, Too @ Crooners | https://www.croonersmn.com/events/a-simple-christmas-wish-too/
+Arne Fogel @ Crooners | https://www.croonersmn.com/events/o-tannenbaum-acme-jazz-company-with-arne-fogel/
+Andrew Walesch Big Band @ Dakota | https://www.dakotacooks.com/event/a-swingin-christmas-w-the-andrew-walesch-big-band-dec-2026/2026-12-21/
+Hymntap Christmas Special @ Dubliner Pub | https://thedublinerpub.com/show/hymntap-christmas-special/?lre_date=2026-12-21
+Argentine Tango @ Indeed Brewing | https://indeedbrewing.com/event/not-another-practica-argentine-tango-at-indeed-brewing/2026-12-21/
+Sophia Kickhofel @ Jazz Central | https://www.jazzcentralstudios.org/event-details/sophia-kickhofel-6
+Blue Ox Trio feat. Bill Eddins & Jack Schabert @ Metronome Brewery | https://metronomebrewery.com/live-music/a-charlie-brown-christmas-with-the-blue-ox-trio/
+Blues Jam with Moses Oakland @ Midway Saloon | https://www.themidwaysaloon.com/events/blues-jam-with-moses-oakland
+Monday Jam @ Minnesota Music Cafe | http://minnesotamusiccafe.com/Home/calendar
+Autotune Karaoke @ Mortimer’s | https://www.mortimerscalendar.com/
+The Darkest Night feat. Nick Nacks, Scotty Pierre, Sabo, Almighty Nas, Luna S. Rosa, Hush CTM Dizz @ Pilllar Forum | https://www.pilllar.com/collections/tickets/products/music-the-darkest-night-12-21-2026
+Open Mic Mondays @ Sociable Cider Werks |
+Open Mic @ Terminal Bar | https://terminalbarmn.com/live-music/
+Roe Family Singers, Mother Banjo Holiday Party @ 331 Club | https://331club.com/
+Ausgang City, Canadian Girlfriend @ White Squirrel | https://whitesquirrelbar.com/event/ausgang-city-w-canadian-girlfriend/
+Thomas Sticha @ White Squirrel | https://whitesquirrelbar.com/event/thomas-sticha-5/
+Gates of Dawn, Pain Apparatus, Kostnatění, Aune Mire @ Zhora Darling | https://link.dice.fm/dc563c0520e2
